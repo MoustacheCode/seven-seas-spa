@@ -7,7 +7,51 @@
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
         integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
     <link rel="stylesheet" href="assets/css/styles.css">
+    <!-- Handlee Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Handlee&display=swap" rel="stylesheet">
     <title>Seven Seas Spar</title>
+
+    <style>
+        section.py-5.bg-light {
+            background: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)), url('assets/images/hero-image.jpg') center center/cover no-repeat;
+            position: relative;
+            min-height: 400px;
+            display: flex;
+            align-items: center;
+        }
+
+        section.py-5.bg-light::before {
+            content: "";
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: rgba(0, 0, 0, 0.4);
+            z-index: 1;
+        }
+
+        section.py-5.bg-light>.container {
+            position: relative;
+            z-index: 2;
+        }
+
+        /* Hero section text color */
+        .hero-section-text {
+            color: #FFEBD4;
+        }
+
+        /* Handlee font for hero heading */
+        .hero-section-heading {
+            font-family: 'Handlee', cursive;
+            color: #FFEBD4;
+        }
+
+        /* Style hero section button text color */
+        .hero-section-btn {
+            color: #3B2F2F !important;
+        }
+    </style>
 
 </head>
 
@@ -42,9 +86,23 @@
         </div>
     </nav>
 
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
-        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
-        crossorigin="anonymous"></script>
+    <!-- Hero Section Start -->
+    <section class="py-5 bg-light">
+        <div class="container position-relative" style="z-index: 2;">
+            <div class="row justify-content-center align-items-center text-center">
+                <div class="col-lg-8">
+                    <h1 class="display-4 fw-bold mb-3 hero-section-heading">Welcome to Seven Seas Spa</h1>
+                    <p class="lead mb-4 hero-section-text">We are dedicated to improving your overall wellbeing</p>
+                    <a href="#" class="btn btn-light btn-lg">Contact Us</a>
+                </div>
+            </div>
+        </div>
+
+        <!-- Hero Section End -->
+
+        <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+            integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+            crossorigin="anonymous"></script>
 
 </body>
 
